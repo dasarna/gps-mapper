@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GPS Mapper Help</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #2a5d84;
+        }
+        h2 {
+            color: #444;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 4px;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        code {
+            background: #eee;
+            padding: 2px 4px;
+            border-radius: 4px;
+            font-family: Consolas, monospace;
+        }
+        .note {
+            background: #fff3cd;
+            border-left: 4px solid #ffecb5;
+            padding: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>GPS Mapper - Help</h1>
+    <p>
+        The <strong>GPS Mapper</strong> application allows you to find the corresponding 
+        <em>GN Division</em>, <em>DS Division</em>, <em>District</em>, and <em>Province</em> 
+        for a given set of geographic coordinates (latitude &amp; longitude). 
+        You can either enter coordinates manually or process a batch of coordinates from a CSV file.
+    </p>
+
+    <div class="section">
+        <h2>1. Manual Search</h2>
+        <ol>
+            <li>Enter the <strong>Latitude</strong> in the first text field.</li>
+            <li>Enter the <strong>Longitude</strong> in the second text field.</li>
+            <li>Click the <strong>Search</strong> button.</li>
+            <li>The table will display the associated:
+                <ul>
+                    <li>GN Division</li>
+                    <li>DS Division</li>
+                    <li>District</li>
+                    <li>Province</li>
+                </ul>
+            </li>
+            <li>To clear the fields, click the <strong>Clear</strong> button.</li>
+        </ol>
+        <div class="note">
+            <strong>Note:</strong> Ensure that latitude and longitude values are entered correctly. 
+            Latitude values range from -90 to 90, and longitude values range from -180 to 180.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. Batch Processing (CSV File)</h2>
+        <ol>
+            <li>Click the <strong>Upload</strong> button to select a CSV file from your computer.</li>
+            <li>Your file <strong>must</strong> have the following columns:
+                <pre>id,latitude,longitude</pre>
+            </li>
+            <li>Once the file is successfully uploaded, click the <strong>Generate</strong> button.</li>
+            <li>You will be prompted to choose a location to save the output file.</li>
+            <li>The resulting CSV file will contain the original data plus the associated:
+                <ul>
+                    <li>GN Division</li>
+                    <li>DS Division</li>
+                    <li>District</li>
+                    <li>Province</li>
+                </ul>
+            </li>
+        </ol>
+        <div class="note">
+            <strong>Note:</strong> Empty rows or missing latitude/longitude values will be skipped or flagged.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>File Format Example</h2>
+        <p>Your input CSV file should look like this:</p>
+        <pre>
+id,latitude,longitude
+1,6.9271,79.8612
+2,7.8731,80.7718
+3,6.0535,80.2210
+        </pre>
+    </div>
+
+    <div class="section">
+        <h2>Troubleshooting</h2>
+        <ul>
+            <li>If the program says <em>"Invalid file format"</em>, check that your CSV headers are exactly <code>id,latitude,longitude</code> with no extra spaces or symbols.</li>
+            <li>If the coordinates return no results, make sure they fall within the mapped region.</li>
+            <li>If the output file does not save, check that you have write permissions to the selected folder.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Contact Support</h2>
+        <p>If you encounter persistent issues, please contact your system administrator or the software provider.</p>
+    </div>
+
+</body>
+</html>
